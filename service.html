@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="แบบฟอร์มแจ้งซ่อมโทรศัพท์มือถือ โน้ตบุ๊ก คอมพิวเตอร์ และอุปกรณ์ไอทีที่ VTEC Computer">
+
+  <title>SERVICE | ร้านวีเทคคอมพิวเตอร์</title>
+</head>
+<body class="form-page service-page">
+  <header class="site-header form-header">
+  <h1>แบบฟอร์มแจ้งซ่อมสินค้า</h1>
+  <nav aria-label="เมนูหลัก">
+    <a href="index.html">กลับหน้าแรก</a>
+  </nav>
+  </header>
+
+  <main class="container form-main">
+    <form class="site-form" action="#" method="post">
+
+      <!-- ข้อมูลผู้แจ้งซ่อม -->
+      <label for="fullname1">ชื่อ-นามสกุล</label>
+      <input id="fullname1" name="fullname1" type="text" autocomplete="name" required>
+      
+      <label for="address">ที่อยู่</label>
+      <textarea id="address" name="address" rows="3" autocomplete="street-address"></textarea>
+
+      <label for="phone1">เบอร์โทรศัพท์</label>
+      <input id="phone1" name="phone1" type="tel" autocomplete="tel" pattern="0[0-9]{8,9}"
+             placeholder="0812345678" required>
+
+      <label for="email1">อีเมล (ไม่บังคับ)</label>
+      <input id="email1" name="email1" type="email" autocomplete="email">
+
+      <!-- ข้อมูลสินค้า -->
+      <label for="product1">ประเภทสินค้า</label>
+      <select id="product1" name="product1" required>
+        <option value="">-- ประเภทสินค้า --</option>
+        <option value="NOTEBOOK">NOTEBOOK</option>
+        <option value="PC">Personal Computer</option>
+        <option value="PRINTER">PRINTER</option>
+        <option value="UPS">UPS</option>
+        <option value="ALL IN ONE">ALL IN ONE</option>
+        <option value="SMARTPHONE">SMARTPHONE</option>
+      </select>
+
+      <label for="brand">ยี่ห้อสินค้า</label>
+      <input id="brand" name="brand" type="text" placeholder="เช่น Acer, ASUS, Canon, Vivo" required>
+
+      <label for="model">รุ่นเครื่อง</label>
+      <input id="model" name="model" type="text" placeholder="กรุณาระบุรุ่นเครื่อง" required>
+
+      <label for="serial">หมายเลขเครื่อง (S/N)</label>
+      <input id="serial" name="serial" type="text" autocomplete="off" placeholder="กรอกหมายเลข S/N">
+
+      <!-- รายละเอียดงานซ่อม -->
+      <label for="det">รายละเอียดอาการเสีย</label>
+      <textarea id="det" name="det" rows="4" placeholder="กรอกรายละเอียดอาการเสียที่พบ" required></textarea>
+      <label for="warranty">สถานะประกันสินค้า</label>
+      
+      <select id="warranty" name="warranty">
+        <option value="">-- เลือกสถานะประกัน --</option>
+        <option value="in">ยังอยู่ในประกัน</option>
+        <option value="out">หมดประกัน</option>
+        <option value="unknown">ไม่ทราบ</option>
+      </select>
+
+      <label for="accessories">อุปกรณ์ที่นำมาด้วย</label>
+      <input id="accessories" name="accessories" type="text"
+       placeholder="เช่น Adapter, สายชาร์จ, กระเป๋า">
+
+      <label for="note">หมายเหตุเพิ่มเติม</label>
+      <textarea id="note" name="note" rows="3"></textarea>
+      <!-- วันที่สะดวกนำเครื่องมาซ่อม -->
+      <label for="delivery-date">วันที่สะดวกนำเครื่องมาซ่อม</label>
+      <input id="delivery-date" name="delivery_date" type="date" required>
+
+      <button type="submit">ยืนยันการแจ้งซ่อม</button>
+    </form>
+  </main>
+</body>
+</html>

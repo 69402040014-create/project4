@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งซื้อสินค้า | VTECCOMPUTER</title>
+</head>
+<body class="form-page order-page">
+    <header class="site-header form-header">
+      <h1>แบบฟอร์มสั่งซื้อสินค้า</h1>
+      <p>VTEC Computer</p>
+      <p><a href="index.html">กลับหน้าแรก</a></p>
+  </header>
+
+  <main class="container form-main">
+    <form class="site-form" action="#" method="post">
+
+      <!-- ข้อมูลผู้สั่งซื้อ -->
+      <label for="fullname">ชื่อ-นามสกุล</label>
+      <input id="fullname" name="fullname" type="text" autocomplete="name" required>
+
+      <label for="phone">เบอร์โทรศัพท์</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel"
+             pattern="0[0-9]{8,9}" placeholder="0812345678" required>
+
+      <label for="email">อีเมล</label>
+        <input id="email" name="email" type="email"
+       autocomplete="email" required>
+
+      <!-- ข้อมูลสินค้า -->
+     <label for="product">สินค้า</label>
+      <select id="product" name="product" required>
+          <option value="">-- เลือกสินค้า --</option>
+          <option value="20999">PC Acer Veriton S2722G Ci5-14400/16GB/512GB M.2/Windows 11 Home (20,999 บาท)</option>
+          <option value="89990">Samsung Galaxy Z Fold8 5G (89,990 บาท)</option>
+          <option value="25990">Acer x Butterbear Aspire Lite 14 Limited Edition (25,990 บาท)</option>
+      </select>
+
+      <label for="qty">จำนวนสินค้า</label>
+      <input id="qty" name="qty" type="number" inputmode="numeric"
+             min="1" max="20" value="1" required>
+
+      <!-- วันที่รับสินค้า -->
+      <label for="delivery-date">วันที่ต้องการรับสินค้า</label>
+        <input id="delivery-date" name="delivery_date"
+        type="date" required>
+
+      <!-- วิธีรับสินค้า -->
+      <fieldset>
+        <legend>วิธีรับสินค้า</legend>
+        <label><input type="radio" name="shipping" value="post" checked> จัดส่งทางไปรษณีย์</label>
+        <label><input type="radio" name="shipping" value="pickup"> รับเองที่ร้าน</label>
+      </fieldset>
+
+      <!-- วิธีชำระเงิน -->
+      <fieldset>
+        <legend>วิธีการชำระเงิน</legend>
+        <label>
+          <input type="radio" name="payment" value="cash" required>
+          เงินสด (ชำระที่ร้าน/ชำระปลายทาง)
+        </label>
+        <label>
+          <input type="radio" name="payment" value="qr">
+          QR Code (สแกนชำระเงิน)
+        </label>
+      </fieldset>
+
+      <!-- ที่อยู่จัดส่ง -->
+      <label for="address">ที่อยู่จัดส่ง</label>
+          <textarea id="address" name="address" rows="3"
+          autocomplete="street-address" required></textarea>
+
+      <button type="submit">ยืนยันคำสั่งซื้อ</button>
+    </form>
+  </main>
+</body>
+</html>
